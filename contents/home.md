@@ -1,5 +1,5 @@
-[![GuoruiC](https://img.shields.io/badge/Guorui_Chen-Scholar-blue?logo=googlescholar)](https://scholar.google.com/citations?hl=zh-CN&user=Y0EnnmoAAAAJ)
-[![GuoruiC](https://img.shields.io/badge/GuoruiC-Github-blue?logo=github)](https://github.com/GuoruiC)
+[![GuoruiC](https://img.shields.io/badge/Zefeng%20Chen-Github-blue?logo=google%20scholar)](https://scholar.google.com/citations?hl=zh-CN&user=Y0EnnmoAAAAJ)
+[![GuoruiC](https://img.shields.io/badge/Zefeng%20Chen-Github-blue?logo=github)](https://github.com/GuoruiC)
 
 I'm currently pursuing a Ph.D. at the School of Information Management, Wuhan University, Wuhan, China.
 
